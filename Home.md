@@ -8,4 +8,4 @@ Welcome to the Alphabet-client wiki!
 Инструменты разработки:
 - Visual Studio 2013 (.Net 4.0 C#)
 - Android Studio (Android Java)
-- Django?? Python?? (Василий, напиши сюда пожалуйста что да как)
+- Django, Python
