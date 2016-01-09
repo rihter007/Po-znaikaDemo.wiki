@@ -2,7 +2,9 @@ Welcome to the Alphabet-client wiki!
 
 This was an old project to try ourselves as a team in developing simple but useful project.
 Our primary skills included: C++ & Windows. Little did we know... :)
-We also know about platforms and ways to create cross-platform code: such as Xamarin or even pure C++ {using JNI for Android (o NDK development)} and {Objective C++ for iOs}.
+
+One can name different approaches of creating cross-platform code: such as Xamarin or even pure C++ {using JNI for Android (o NDK development)} and {Objective C++ for iOs}. But our goal was just to try ourselves.
+
 After several tries we came to a decision that it is not that easy to create a really helpful application.
 Due to our full time job we just had no time to finish it.
 
